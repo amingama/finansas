@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1e3a8a"/>
+      <stop offset="50%" stop-color="#2563eb"/>
+      <stop offset="100%" stop-color="#0284c7"/>
+    </linearGradient>
+    <linearGradient id="avatarGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#e2e8f0"/>
+    </linearGradient>
+  </defs>
+  <!-- Background Circle -->
+  <circle cx="64" cy="64" r="64" fill="url(#bgGrad)"/>
+  
+  <!-- Subtle Inner Border -->
+  <circle cx="64" cy="64" r="62" fill="none" stroke="#ffffff" stroke-opacity="0.25" stroke-width="2"/>
+  
+  <!-- Head -->
+  <circle cx="64" cy="46" r="22" fill="url(#avatarGrad)"/>
+  
+  <!-- Shoulders / Body -->
+  <path d="M 28 108 C 28 84, 44 76, 64 76 C 84 76, 100 84, 100 108 Z" fill="url(#avatarGrad)"/>
+  
+  <!-- Neck Shadow -->
+  <ellipse cx="64" cy="69" rx="10" ry="4" fill="#cbd5e1" opacity="0.6"/>
+</svg>

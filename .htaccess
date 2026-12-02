@@ -1,0 +1,14 @@
+<IfModule mod_rewrite.c>
+    Options -Indexes -MultiViews
+    RewriteEngine On
+
+    # Allow access only to the public/ directory (Laravel entry point & public assets)
+    RewriteRule ^public(/.*)?$ - [L]
+
+    # Return 404 Not Found for root listing, internal directories, sensitive files (.env, etc.), and invalid paths
+    RewriteRule .* - [R=404,L]
+</IfModule>
+
+<IfModule !mod_rewrite.c>
+    Options -Indexes
+</IfModule>
